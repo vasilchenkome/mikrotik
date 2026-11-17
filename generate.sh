@@ -3,7 +3,7 @@
 # Configuration
 COUNTRY_CODE="ru"
 ROUTE_COMMENT="country_ru"
-GATEWAY="192.168.0.1"
+GATEWAY="pppoe-RT"
 OUTPUT_FILE="ru.rsc"
 URL="https://raw.githubusercontent.com/ipverse/country-ip-blocks/refs/heads/master/country/ru/ipv4-aggregated.txt"
 
